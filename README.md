@@ -1,4 +1,4 @@
-# Sistema de Extensão Universitária
+# Sistema de Projetos de Extensão Universitário
 
 Projeto desenvolvido para a disciplina de Banco de Dados.
 
@@ -6,7 +6,7 @@ Projeto desenvolvido para a disciplina de Banco de Dados.
 
 Este sistema foi desenvolvido em Java utilizando JDBC para realizar a conexão com um banco de dados MySQL. O objetivo é demonstrar operações básicas de acesso ao banco de dados.
 
-## Tecnologias utilizadas
+## Tecnologia utilizadas
 
 - Java
 - MySQL
