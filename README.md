@@ -28,7 +28,7 @@ Este sistema foi desenvolvido em Java utilizando JDBC para realizar a conexão c
 
 ## Autores
 
-Hudglan Silva
-Caio Norton
-Raimundo Pereira 
-Eduardo Lucena
+- Hudglan Silva
+- Caio Norton
+- Raimundo Pereira 
+- Eduardo Lucena
